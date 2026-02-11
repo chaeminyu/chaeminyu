@@ -3,17 +3,20 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaeminyu@sookmyung.ac.kr)
 
 ### About
-> 🏫 Sookmyung Women's University - B.S. in Computer Science (Expected 2026)
+> 🏢 Cybersecurity Consultant @ KPMG Korea
 > 
-> 💻 Backend Developer & Cloud Engineering & Cybersecurity Enthusiast
+> 🏫 Sookmyung Women's University - B.S. in Computer Science (Feb 2026)
 > 
-> 🌏 Fluent in Korean & English
+> 💻 Cloud Security/Engineering & DevSecOps & Backend Dev. Enthusiast
+> 
+> 🌏 Fluent in Korean & English (OPIc AL)
 
 ### Leadership & Affiliations
 |                     |                           Organization                        |
 | ------------------- | ------------------------------------------------------------- |
-|2025.6 ~ Present    | 🟢 **삼정KPMG: Cybersecurity Intern** |
-|2025.1 ~ Present    | 🟢 멋쟁이사자처럼 Likelion 13th: **Vice President & Backend Dev Mentor** |
+|2026.1 ~ Present   | 🟢 **KPMG Korea: Cybersecurity Consultant** |
+|2025.6 ~ 2025.9    | KPMG Korea: Cybersecurity Intern |
+|2025.1 ~ 2025.12    | 멋쟁이사자처럼 Likelion 13th: **Vice President & Backend Dev Mentor** |
 |2025.1 ~ 2025.7     | AWS Cloud Clubs SMWU 3rd Member |
 |2024.9 ~ 2024.12     | Google Developers Group on Campus Sookmyung: Machine Learning |
 |2024.3 ~ 2024.12     | 멋쟁이사자처럼 Likelion 12th: Backend Development |
@@ -32,7 +35,8 @@
 
 |   Duration    | Project    |  Role | Technologies |
 | ------------- | ------------- | ---- | ---- |
-| 2025.1 ~ Present | [Coffee Chat Web App](https://github.com/sooktin/backend_repository) | Backend & Cloud Developer | ![Spring Boot](https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) |
+| 2025.12 ~ 2026.2 | [Likelion 14th Recruitment Website](https://github.com/Likelion-at-SMWU-WebFounder/Recruit-Backend-v3) | DevSecOps & Backend Engineer | ![Spring Boot](https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) |
+| 2025.1 ~ 2025.5 | [Coffee Chat Web App](https://github.com/sooktin/backend_repository) | Backend & Cloud Developer | ![Spring Boot](https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) |
 | 2024.10 ~ 2025.1| [FinEdu AI](https://github.com/chaeminyu/FinEdu-Backend.git) | Backend & Cloud Developer | ![Spring Boot](https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) |
 | 2024.10 ~ 2024.11 | [NUGU](https://github.com/Line4Thon-Nugu/Nugu-Backend) 🏆 | Backend Developer | ![Spring Boot](https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) |
 | 2024.10 ~ 2024.12| [식집사](https://github.com/chaeminyu/android-shick-jip) | Full Stack Developer | ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) |
