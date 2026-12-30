@@ -7,7 +7,9 @@
 > 
 > 🏫 Sookmyung Women's University - B.S. in Computer Science (Feb 2026)
 > 
-> 💻 Cloud Security/Engineering & DevSecOps & Backend Dev. Enthusiast
+> 🏢 Currently: Penetration Testing & Red Teaming / Compliance
+>
+> 💻 Interests: Cloud Security/Engineering & DevSecOps & Backend Dev. Enthusiast
 > 
 > 🌏 Fluent in Korean & English (OPIc AL)
 
